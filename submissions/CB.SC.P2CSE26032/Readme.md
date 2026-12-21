@@ -103,4 +103,4 @@ CB.SC.P2CSE26032/
 
 ## AI-Assistance Disclosure
 
-AI assistance was used to help structure and draft parts of the notebook and this README. The implementation and results should be reviewed and verified by the student. The student is responsible for understanding the code, experiments, and observations and for explaining them during the individual evaluation.
+Chat GPT was used to help structure and draft parts of the notebook and this README. The implementation and results should be reviewed and verified by the student. The student is responsible for understanding the code, experiments, and observations and for explaining them during the individual evaluation.
