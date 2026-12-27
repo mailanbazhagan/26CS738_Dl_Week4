@@ -1,0 +1,5 @@
+Unnamed: 0,Configuration,Parameters,Epochs,Training Time (s),Best Validation Loss
+0,Baseline,17226,100,4.31,0.0583
+1,Dropout,17226,100,5.57,0.0448
+2,L2 Regularisation,17226,100,4.51,0.0589
+3,Combined Regularisation,17226,55,2.78,0.0599

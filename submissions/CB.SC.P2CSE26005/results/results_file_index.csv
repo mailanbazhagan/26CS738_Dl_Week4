@@ -1,0 +1,25 @@
+File,Type
+capacity_parameters_vs_test_accuracy.png,PNG image
+capacity_results.csv,CSV table
+capacity_train_vs_test_accuracy.png,PNG image
+capacity_training_and_test_loss.png,PNG image
+circles_decision_boundaries.png,PNG image
+digit_confusion_matrices.png,PNG image
+digit_mlp_training_loss.png,PNG image
+digit_model_metrics.csv,CSV table
+digit_samples.png,PNG image
+figure_18.png,PNG image
+incorrect_digit_predictions.png,PNG image
+moons_and_circles_datasets.png,PNG image
+moons_decision_boundaries.png,PNG image
+nonlinear_model_accuracy.png,PNG image
+nonlinear_model_comparison.csv,CSV table
+regularisation_results.csv,CSV table
+regularisation_test_accuracy.png,PNG image
+regularisation_test_results.csv,CSV table
+regularisation_training_validation_accuracy.png,PNG image
+regularisation_training_validation_loss.png,PNG image
+xor_dataset.png,PNG image
+xor_decision_boundaries.png,PNG image
+xor_model_comparison.csv,CSV table
+xor_training_loss.png,PNG image
