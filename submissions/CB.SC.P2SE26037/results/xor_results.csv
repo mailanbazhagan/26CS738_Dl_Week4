@@ -1,0 +1,5 @@
+Model,Hidden neurons,Predictions,Accuracy,Trainable parameters
+Single-layer,0,"[1, 1, 1, 1]",0.5,3
+MLP-2,2,"[0, 1, 1, 0]",1.0,9
+MLP-4,4,"[0, 1, 1, 0]",1.0,17
+MLP-8,8,"[0, 1, 1, 0]",1.0,33
