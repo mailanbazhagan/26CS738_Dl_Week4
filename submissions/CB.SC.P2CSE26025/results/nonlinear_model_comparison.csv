@@ -1,0 +1,11 @@
+Unnamed: 0,Dataset,Model,Test Accuracy (%)
+0,Two Moons,Logistic Regression,85.0
+1,Two Moons,MLP 2-4-1,86.0
+2,Two Moons,MLP 2-8-1,98.0
+3,Two Moons,MLP 2-8-8-1,98.0
+4,Two Moons,MLP 2-32-32-1,95.0
+5,Concentric Circles,Logistic Regression,42.0
+6,Concentric Circles,MLP 2-4-1,95.0
+7,Concentric Circles,MLP 2-8-1,97.0
+8,Concentric Circles,MLP 2-8-8-1,97.0
+9,Concentric Circles,MLP 2-32-32-1,96.0
