@@ -1,0 +1,5 @@
+Unnamed: 0,Model,Hidden Neurons,Final Loss,Accuracy (%)
+0,Single-Layer Perceptron,0,0.6931,50.0
+1,MLP,2,0.3466,50.0
+2,MLP,4,0.0,100.0
+3,MLP,8,0.0,100.0
