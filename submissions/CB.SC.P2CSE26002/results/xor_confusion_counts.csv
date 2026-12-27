@@ -1,0 +1,13 @@
+model,TN,FP,FN,TP
+Classical Perceptron,1,1,1,1
+Single layer BCE,1,1,2,0
+2-2-1 identity,1,1,1,1
+2-2-1 tanh,2,0,0,2
+2-4-1 identity,1,1,1,1
+2-4-1 tanh,2,0,0,2
+3-4-1 identity,0,2,1,1
+3-4-1 tanh,2,0,0,2
+2-8-1 identity,1,1,1,1
+2-8-1 tanh,2,0,0,2
+2-8-64-1 identity,1,1,1,1
+2-8-64-1 tanh,2,0,0,2

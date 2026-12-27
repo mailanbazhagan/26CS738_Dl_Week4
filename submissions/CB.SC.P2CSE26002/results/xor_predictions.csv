@@ -1,0 +1,5 @@
+x1,x2,target,Classical Perceptron,Single layer BCE,2-2-1 identity,2-2-1 tanh,2-4-1 identity,2-4-1 tanh,3-4-1 identity,3-4-1 tanh,2-8-1 identity,2-8-1 tanh,2-8-64-1 identity,2-8-64-1 tanh
+0.0,0.0,0,1,1,0,0,1,0,1,0,1,0,1,0
+0.0,1.0,1,1,0,1,1,0,1,0,1,1,1,1,1
+1.0,0.0,1,0,0,0,1,1,1,1,1,0,1,0,1
+1.0,1.0,0,0,0,1,0,0,0,1,0,0,0,0,0
