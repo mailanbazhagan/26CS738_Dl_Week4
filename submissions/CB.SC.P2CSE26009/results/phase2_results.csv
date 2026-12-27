@@ -1,0 +1,11 @@
+Dataset,Model,Parameters,Train acc,Test acc,Time (s)
+Moons,Logistic Regression,3,0.863,0.853,
+Circles,Logistic Regression,3,0.52,0.473,
+Moons,MLP A (2→4→1),17,0.9,0.867,21.3
+Moons,MLP B (2→8→1),33,0.98,0.987,21.9
+Moons,MLP C (2→8→8→1),105,0.991,0.967,22.8
+Moons,MLP D (2→32→32→1),1185,0.991,0.96,22.3
+Circles,MLP A (2→4→1),17,0.986,0.967,22.5
+Circles,MLP B (2→8→1),33,1.0,0.98,22.3
+Circles,MLP C (2→8→8→1),105,1.0,0.98,23.3
+Circles,MLP D (2→32→32→1),1185,1.0,0.973,24.1
