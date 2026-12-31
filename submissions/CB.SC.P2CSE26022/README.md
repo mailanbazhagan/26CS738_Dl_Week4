@@ -3,8 +3,8 @@
 **Course:** 26CS738 – Deep Learning  
 **Programme:** M.Tech. CSE  
 **Laboratory:** Lab 04  
-**Student Name:** Nivetha S 
-**University Roll Number:** CB.SC.P2CSE26022
+**Student Name:** Nivetha S              
+**Roll Number:** CB.SC.P2CSE26022
 
 ## Objective
 
@@ -41,17 +41,17 @@ The experiments investigate nonlinear classification, decision boundaries, handw
 
 | Component | Details |
 |---|---|
-| Framework | [PyTorch / TensorFlow-Keras] |
+| Framework | TensorFlow-Keras |
 | Dataset | XOR, Two Moons, Circles, Handwritten Digits |
 | Supporting Library | Scikit-learn |
-| Random Seed | [Actual seed used] |
+| Random Seed | 42 |
 
 Refer to the notebook for the complete implementation, hyperparameters, experimental results and analysis.
 
 ## Repository Structure
 
 ```
-<CB.SC.P2CSE26022>/
+CB.SC.P2CSE26022/
 ├── README.md
 ├── Lab_04.ipynb
 ```
@@ -62,4 +62,4 @@ This laboratory explores the learning capabilities of Multi-Layer Perceptrons an
 
 ## AI Assistance Disclosure
 
-AI tools were utilised to support code implementation and refinement, debugging, conceptual understanding of the problem.
+AI tools were utilised to support notebook structuring, code development and refinement, debugging, and conceptual understanding of the problem.
